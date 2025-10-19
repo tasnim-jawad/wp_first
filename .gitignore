@@ -1,0 +1,19 @@
+# WordPress core files
+wp-admin/
+wp-includes/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Uploads
+wp-content/uploads/
+
+# Cache and temp files
+wp-content/cache/
+wp-content/backups-*/
+
+# Config files (optional, for security)
+wp-config.php
